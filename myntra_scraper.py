@@ -2,6 +2,7 @@ import pandas as pd
 import time
 import random
 import re
+import shutil
 import dash
 from dash import dcc, html
 import plotly.express as px
@@ -21,6 +22,13 @@ def scrape_myntra_data():
     chrome_options.add_argument("--headless")
     chrome_options.add_argument("--disable-blink-features=AutomationControlled")
     chrome_options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)")
+    chrome_options.add_argument("--no-sandbox")
+    chrome_options.add_argument("--disable-dev-shm-usage")
+
+    # On Linux (Codespaces/containers) the browser is "chromium", not "chrome"
+    chromium_path = shutil.which("chromium") or shutil.which("chromium-browser")
+    if chromium_path:
+        chrome_options.binary_location = chromium_path
 
     # Set up WebDriver
     service = Service()
