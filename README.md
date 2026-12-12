@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/animated-commerce-pipeline.svg" alt="Animated Myntra analytics pipeline" width="100%"></p>
+
 # Real-Time E-Commerce Analytics Dashboard — Myntra
+
+<p align="center"><strong>Automated fashion-market collection with a continuously refreshed visual dashboard.</strong></p>
+
+<p align="center"><img alt="Selenium" src="https://img.shields.io/badge/Selenium-browser%20automation-43B02A?logo=selenium&logoColor=white"> <img alt="Dash" src="https://img.shields.io/badge/Dash-live%20dashboard-008DE4?logo=plotly&logoColor=white"> <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/RahulSodhi-git/Real-Time-E-Commerce-Analytics-Dashboard--myntra/test.yml?label=CI"></p>
 
 Scrapes live product listings from **Myntra** using **Selenium**, then serves them
 in an interactive **Dash + Plotly** dashboard that refreshes in the background — a
